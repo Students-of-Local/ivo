@@ -12,6 +12,8 @@ description: >-
 # Suppliers and Procurement
 
 Find, vet, compare, and manage physical-goods manufacturers, wholesalers, and key vendors with apples-to-apples landed cost math and tight quality controls. Use `skills/suppliers/references/supplier-rfq-template.md` for structured RFQs, compute all unit costs and reorder points via `skills/business-finance/scripts/biz_calc.py`, check import/product agencies in `skills/state-law/references/federal-business-agencies.md`, and review supply contracts via `skills/business-law/SKILL.md`.
+To check whether an electronic component fits, use [Dunstan](https://github.com/Students-of-Local/dunstan) (`parts`).
+Record the purchase with `skills/business-finance/SKILL.md`.
 
 ## 1. Define product spec and sourcing route
 
@@ -59,6 +61,7 @@ python3 <ivo-dir>/skills/business-finance/scripts/biz_calc.py landed-cost \
 
 - **Verify tariffs live**: look up the exact 10-digit HTS code and current MFN + Section 301/232/reciprocal duty rates on `https://hts.usitc.gov/` (label tariff rates `In flux` and record the read date; confirm final HTS classification with a licensed US customs broker).
 - Never compare an EXW quote against a DDP quote without normalizing freight, broker fees, duties, insurance, packaging, tooling amortization, and expected defect/shrinkage rate.
+- Check minimum orders and price breaks. A lower unit price on stock you do not need can cost more.
 
 Done when every shortlisted supplier is ranked in one side-by-side table by `landed_cost_per_sellable_unit`, gross margin, MOQ, lead time, and payment terms.
 

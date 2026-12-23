@@ -38,6 +38,8 @@ Done when the entity comparison includes state formation/foreign-qualification c
 ## 3. Draft or redline commercial contracts
 
 Use `skills/business-law/references/contract-checklist.md` to walk every major clause systematically before proposing edits.
+Read the definitions and amendments before the clause. Capitalized words may not mean what they seem to.
+Count notice periods the way the contract does: calendar or business days, sent or received.
 
 - **MSA + SOW**: separate legal terms (MSA: IP, liability, indemnity, confidentiality, termination, governing law) from commercial deliverables (SOW: scope, milestones, acceptance criteria, pricing, change-order procedure).
 - **SaaS Terms of Service & Privacy Policy**: align subscription billing and auto-renewal disclosures with FTC rules and state Automatic Renewal Laws, define service availability/SLAs honestly, cap liability, include acceptable use and data-processing terms, and ensure the privacy policy matches actual data collection and state privacy thresholds (`skills/state-law/SKILL.md`).

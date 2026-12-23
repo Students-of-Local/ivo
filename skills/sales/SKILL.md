@@ -12,6 +12,7 @@ description: >-
 # Sales and Proposals
 
 Move qualified buyers from verified first contact to clean, profitable agreements without hype, fake urgency, or margin-destroying discounts. Calculate every quote with `skills/business-finance/SKILL.md` (`biz_calc.py quote`), review legal terms with `skills/business-law/SKILL.md`, and build slide decks with `skills/presentations/SKILL.md`.
+Send work for a whole audience to `skills/marketing/SKILL.md`.
 
 ## 1. Qualify prospects and run pre-call research
 
@@ -42,6 +43,7 @@ Done when the draft names one real public fact, makes one clear ask, and stops b
   3. *Desired outcome & timeline*: what measurable result makes this a win, and what date drives the schedule?
   4. *Decision process & budget*: who signs, who uses it, what legal/security reviews apply, and what budget band is approved?
 - **Tailored demo rule**: show only the 2 to 3 workflows tied directly to the buyer's stated pains, in the buyer's vocabulary, followed by explicit next steps (date, attendees, decision criteria). Do not give a generic feature tour.
+- **Discovery notes**: quote the buyer for each field. With no quote, write unknown.
 
 Done when discovery notes capture pain, quantified impact, decision maker, target date, and agreed next step with a calendar date.
 

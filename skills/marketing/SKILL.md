@@ -11,6 +11,8 @@ description: >-
 # Marketing and Positioning
 
 Build honest, measurable demand generation anchored in real customer problems and verified unit economics. Pull allowable CAC and margin ceilings from `skills/business-finance/SKILL.md`, and check state/federal marketing rules via `skills/state-law/SKILL.md` and `skills/state-law/references/federal-business-agencies.md`.
+Send work on one named prospect to `skills/sales/SKILL.md`.
+Send the artwork to [Hildegard](https://github.com/Students-of-Local/hildegard) (`hildegard-design`).
 
 ## 1. Define ICP and sharp positioning
 
@@ -56,6 +58,7 @@ Done when every claim in the copy ties to a real fact, objections are answered a
 - **1-page Campaign Brief**: Goal (numeric), Audience, Offer, Channels, Creative/Copy Assets, Tracking (UTM naming convention + conversion event), Budget Cap, Dates, and Owner.
 - **Funnel & cohort review**: report exact counts and conversion rates at every stage (`Impressions -> Clicks -> Qualified Leads -> Opportunities -> Closed Won -> Retained at Day 90`) with exact denominators and date ranges. Separate blended CAC from paid CAC.
 - **A/B testing discipline**: test one primary hypothesis at a time (headline, offer, pricing page layout), declare the primary metric and minimum sample size before starting, and do not call a winner on tiny noisy samples.
+- **A/B test denominator**: divide conversions by eligible people, not by impressions.
 - **Hard stop**: draft copy, briefs, and ad setups only; never publish pages, launch paid ad spend, or send mass emails autonomously.
 
 Done when the brief or audit includes exact metrics, denominators, compliance checks, and `Status: drafted; ready for owner review before publishing or spending.`
