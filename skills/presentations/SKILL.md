@@ -10,6 +10,7 @@ description: >-
 # Business Presentations and Executive Decks
 
 Build crisp, decision-ready slide decks using the Pyramid Principle, real denominators, and clean 16:9 HTML/PDF output. Pull financial tables and unit economics from `skills/business-finance/SKILL.md` (`biz_calc.py --json`), operational KPIs from `skills/management/SKILL.md`, and commercial scope from `skills/sales/SKILL.md`.
+Send an academic talk to [Aquinas](https://github.com/Students-of-Local/aquinas) (`presentations`).
 
 ## 1. Pick the deck type and outline the narrative first
 
@@ -42,6 +43,7 @@ Done when every slide has an action title and the titles read alone tell the com
 - **Real denominators and dates on every metric**: write `"$142k MRR (+18% QoQ, n=64 active accounts, as of 2026-09-30)"`, never `"Strong growth"`. Never invent logos, testimonials, market sizes, or forecasts without clearly labeling `Projected` vs `Actual`.
 - **Speaker notes**: give each slide 2 to 4 brief spoken talking points (what to say out loud without reading the slide verbatim).
 - **Grayscale-safe contrast**: design so every table, callout, and status badge stays legible when printed in black and white (pair color with explicit text labels like `ON TRACK`, `AT RISK`, `OFF TRACK`).
+- **Bar charts**: start the axes at zero.
 
 Done when no slide exceeds one primary visual/table plus concise takeaways, and every number carries its period and source.
 

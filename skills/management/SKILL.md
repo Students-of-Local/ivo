@@ -17,6 +17,7 @@ Build repeatable operating systems that turn strategy into weekly execution with
 - **Annual plan (1 page)**: 3 to 5 company priorities, cash/revenue/margin targets from `skills/business-finance/SKILL.md`, hiring plan, and explicit non-goals.
 - **Quarterly OKRs**: 2 to 4 Objectives per quarter, each with 2 to 4 numeric Key Results (baseline, target, owner, due date). Every KR measures an outcome, not an activity list.
 - **Weekly KPI scorecard (5 to 12 leading + lagging metrics)**: every row carries `Metric`, `Owner`, `Target`, `Actual`, `Status (Green / Yellow / Red)`, and `1-Line Root Cause / Action` whenever Yellow or Red.
+- **Metric definitions**: define a metric by numerator, denominator, source and period, or leave it out.
 - **Structured weekly ops review (30 to 45 minutes)**:
   1. Scorecard exceptions only (skip Green metrics).
   2. Top 3 bottlenecks and owner commitments for the next 7 days.
@@ -34,6 +35,7 @@ Draft SOPs so a qualified newcomer can execute the workflow without guessing:
 3. **Numbered steps**: one verb-led action per step, ending with a concrete check ("Confirm tracking number matches PO quantity" rather than "Verify shipment").
 4. **Exceptions & escalation**: exact failure conditions and who handles them.
 5. **Definition of done**: observable end state and where the completion artifact is logged.
+6. **Warnings**: put a warning before the step it protects, not after.
 
 Done when every step has a verifiable check and no step relies on tribal memory.
 

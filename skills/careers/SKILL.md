@@ -8,6 +8,8 @@ description: >-
 # Careers, resumes, and compensation
 
 Prepare honest, high-signal application materials and side-by-side offer math. The person owns every word and submits every application.
+Send a personal bio or post to [Hildegard](https://github.com/Students-of-Local/hildegard) (`hildegard-blog`).
+Send a scholarship application to [Aquinas](https://github.com/Students-of-Local/aquinas) (`grants-scholarships`).
 
 ## 1. Strict truthfulness rules
 
@@ -24,6 +26,7 @@ Prepare honest, high-signal application materials and side-by-side offer math. T
    - Private sector: 1 page under ~10 years of experience, 2 pages only when depth warrants it.
    - Federal (USAJOBS): include full dates (`MM/YYYY`), hours per week, grade/level where applicable, and explicit duties tied to specialized experience requirements.
 4. **Cover letters and outreach:** 3 short paragraphs (specific role/problem, 2 concrete verified achievements that match it, direct close). Keep tone human and concise.
+5. **Gaps:** list the posting's requirements the person does not meet, with an honest answer ready for each.
 
 ## 3. Offer and compensation comparison
 

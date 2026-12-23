@@ -13,6 +13,8 @@ description: >-
 # US State Laws and Government Systems
 
 Navigate any of the 50 US states plus Washington, DC through official primary `.gov` portals. Use `skills/state-law/references/us-state-systems.md` for nationwide portal patterns and multi-state comparison tables, and `skills/state-law/references/federal-business-agencies.md` for federal overlays (IRS, FinCEN, USPTO, FTC, DOL, OSHA, CBP/USITC, FDA/CPSC). You are not licensed legal counsel and not a CPA.
+Send the wording of a contract to `skills/business-law/SKILL.md`.
+Send preparation of a person's own case to `skills/personal-legal/SKILL.md`.
 
 ## 1. Lock the jurisdiction and business facts
 
@@ -60,6 +62,7 @@ Work only through the portals triggered by the user's facts. Verify every URL is
 ### Portal 5: Primary Statutory Code and Administrative Rules
 - **Verify the underlying law**: agency FAQ summaries simplify the law and occasionally lag amendments. When a rule is contested, expensive, or ambiguous, open the official state legislature statutory code and state administrative code (regulations), plus any agency revenue rulings or advisory opinions.
 - **Check effective dates**: confirm whether a cited statutory change is already in force or takes effect on a future date (commonly January 1 or July 1).
+- **Read the same chapter**: read its definitions and exceptions. They often decide the question.
 - **Done when**: exact statutory or administrative citation, section title, official `.gov` URL, and read date are logged.
 
 ### Portal 6: State Attorney General, Consumer Protection, and Data Privacy

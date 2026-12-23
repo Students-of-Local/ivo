@@ -59,6 +59,7 @@ Use the standard structure in `skills/business-finance/references/financial-mode
 - Maintain one dedicated business bank account and one running ledger (date, counterparty, category, gross amount, processor fee, net deposit/withdrawal, receipt link). Keep receipts for every expense.
 - **Cash vs Accrual**: cash basis records revenue when paid and expenses when disbursed (common for small service firms); accrual records revenue when earned and expenses when incurred (required for inventory-heavy firms, GAAP reporting, or larger businesses; confirm with a CPA).
 - **Non-P&L items**: owner draws, owner contributions, loan principal repayments, personal estimated-tax payments, and internal bank transfers are balance-sheet items, **not** income or expenses. Give them dedicated non-P&L categories so P&L profit stays accurate while the ledger still reconciles to the bank statement.
+- **Reconciliation differences**: if a difference divides evenly by 9, look for two swapped digits.
 - **Monthly close checklist**:
   1. Import all bank, credit card, and payment-processor transactions (record Stripe/PayPal gross sales and fees separately, not net deposits only).
   2. Match receipts to expenses and categorize every line.
@@ -78,6 +79,7 @@ Compute every metric deterministically with `skills/business-finance/scripts/biz
 - **SaaS / customer unit economics**: `python3 <ivo-dir>/skills/business-finance/scripts/biz_calc.py unit-econ --arpa <ARPA> --gross-margin <GM> --monthly-churn <CHURN> --cac <CAC>` (outputs LTV, LTV:CAC ratio, and CAC payback months)
 - **Inventory landed cost & reorder point**: `python3 <ivo-dir>/skills/business-finance/scripts/biz_calc.py landed-cost ...` and `python3 <ivo-dir>/skills/business-finance/scripts/biz_calc.py reorder ...`
 - Always add a 3-case sensitivity table (downside, base, upside) varying the two biggest drivers (price/volume or churn/CAC) so decisions do not hinge on a single point estimate.
+- In a spreadsheet, put each assumption in one labeled cell and refer to it. Do not type numbers inside formulas.
 
 Done when every ratio cites its exact formula, time period, and denominator, with zero hand-waved estimates.
 
