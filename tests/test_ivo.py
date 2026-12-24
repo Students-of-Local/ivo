@@ -38,6 +38,13 @@ def _run_cli(*args: str) -> subprocess.CompletedProcess[str]:
 
 
 class TestRepoCheck(unittest.TestCase):
+    def test_fallback_when_search_or_visual_checks_are_unavailable(self):
+        for path in ("README.md", "SKILL.md", "skills/ivo/SKILL.md"):
+            with self.subTest(guide=path):
+                text = (REPO_ROOT / path).read_text()
+                self.assertRegex(text, r"LSS.*LSU.*unavailable.*local browser or document viewer")
+                self.assertIn("report any checks you could not run", text)
+
     def test_live_repo_passes(self) -> None:
         errors = check.run_checks(REPO_ROOT)
         self.assertEqual(errors, [], f"Unexpected check errors: {errors}")
