@@ -60,4 +60,4 @@ Ivo (`Ivo (Business & Law)`) is named after **St. Ivo**, patron of lawyers, advo
 | **aquinas** | Aquinas (Academic) | Academic research, citations, courses, exams, flashcards, Socratic study |
 | **albertus** | Albertus (Science) | Frontier chemistry, biology, physics, and mathematical/algorithmic discovery |
 
-- Use **LSS** (Local Studio Search) to locate official statutes, Secretary of State portals and USITC tariff schedules. Verify the text on the primary site. Use [LSU (Local Studio Use)](https://github.com/Students-of-Local/local-studio-use) for browser lookups and desktop checks of PDFs and slide decks.
+- Use **LSS** (Local Studio Search) to locate official statutes, Secretary of State portals and USITC tariff schedules. Verify the text on the primary site. Use [LSU (Local Studio Use)](https://github.com/Students-of-Local/local-studio-use) for browser lookups and desktop checks of PDFs and slide decks. If either tool is unavailable, use a local browser or document viewer and report any checks you could not run.
